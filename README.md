@@ -51,4 +51,4 @@ The following Git commands were used during this project:
 This project demonstrates practical experience with Git and GitHub, including repository creation, version control, branching, merging, and collaboration workflows.
 
 ## Conflict Demo
-This project uses Git for version control and collaboration.
+This project demonstrates Git collaboration using a feature branch.
