@@ -50,3 +50,6 @@ This project demonstrates practical experience with Git and GitHub, including re
 
 ## Conflict Demo
 This project demonstrates Git collaboration using both main and feature branches.
+
+## Pull Request Workflow
+Pull Requests allow developers to review code changes before merging them into the main branch.
