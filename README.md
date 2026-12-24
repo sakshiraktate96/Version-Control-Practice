@@ -7,9 +7,9 @@ This project demonstrates practical knowledge of Linux basics, Git, and GitHub r
 - Understand basic Linux commands.
 - Create and manage a local Git repository.
 - Track changes using Git.
-- Create and merge branches.
-- Resolve Git merge conflicts.
-- Create and merge Pull Requests using GitHub.
+- Create and manage branches.
+- Understand merge conflict resolution.
+- Practice GitHub Pull Requests.
 
 ## Tools Used
 - Git Bash
@@ -18,27 +18,31 @@ This project demonstrates practical knowledge of Linux basics, Git, and GitHub r
 - Visual Studio Code
 
 ## Project Structure
-- README.md
-- index.html
-- style.css
+```text
+Version-Control-Practice/
+├── README.md
+├── index.html
+├── style.css
+└── screenshots/
+```
 
 ## Author
 Sakshi Raktate
 
 ## Git Branching
-A branch allows developers to work on new features
-without affecting the main branch.
+Branches allow developers to work on new features without directly affecting the main branch.
 
 ## Git Commands Practiced
-- git init
-- git add
-- git commit
-- git push
-- git branch
-- git checkout## Project Status
-
-## Project status
-This project is developed using Git and GitHub.
+- `git init` – Initialize repository
+- `git add` – Stage changes
+- `git commit` – Save changes
+- `git push` – Upload changes
+- `git branch` – Manage branches
+- `git checkout` – Switch branches
+- `git merge` – Merge branches
 
 ## Project Status
-This project is maintained using Git and GitHub.
+This project demonstrates practical experience with Git and GitHub, including repository management, branching, and version control.
+
+## Conflict Demo
+This project demonstrates Git branching and version control.
