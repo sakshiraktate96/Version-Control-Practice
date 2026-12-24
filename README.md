@@ -18,9 +18,13 @@ This project demonstrates practical knowledge of Linux basics, Git, and GitHub r
 - Visual Studio Code
 
 ## Project Structure
-- README.md
-- index.html
-- style.css
+Version-Control-Practice/
+│
+├── README.md
+├── index.html
+├── style.css
+└── screenshots/
+    └── Project screenshots
 
 ## Author
 Sakshi Raktate
@@ -30,15 +34,21 @@ A branch allows developers to work on new features
 without affecting the main branch.
 
 ## Git Commands Practiced
-- git init
-- git add
-- git commit
-- git push
-- git branch
-- git checkout## Project Status
 
-## Project status
-This project is developed using Git and GitHub.
+The following Git commands were used during this project:
+
+- `git init` – Initialize a Git repository
+- `git add` – Stage changes
+- `git commit` – Save changes
+- `git push` – Upload changes to GitHub
+- `git pull` – Fetch and integrate remote changes
+- `git branch` – Manage branches
+- `git checkout` – Switch between branches
+- `git merge` – Merge branches
 
 ## Project Status
-This project is maintained using Git and GitHub.
+
+This project demonstrates practical experience with Git and GitHub, including repository creation, version control, branching, merging, and collaboration workflows.
+
+## Conflict Demo
+This project uses Git for version control and collaboration.
