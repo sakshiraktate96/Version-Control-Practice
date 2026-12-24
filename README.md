@@ -37,3 +37,5 @@ without affecting the main branch.
 - git branch
 - git checkout
 
+## Project Status
+This project is managed using Git and GitHub.
