@@ -24,3 +24,16 @@ This project demonstrates practical knowledge of Linux basics, Git, and GitHub r
 
 ## Author
 Sakshi Raktate
+
+## Git Branching
+A branch allows developers to work on new features
+without affecting the main branch.
+
+## Git Commands Practiced
+- git init
+- git add
+- git commit
+- git push
+- git branch
+- git checkout
+
