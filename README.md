@@ -40,6 +40,5 @@ without affecting the main branch.
 ## Project status
 This project is developed using Git and GitHub.
 
-
 ## Project Status
-This project is managed using Git and GitHub.
+This project is maintained using Git and GitHub.
