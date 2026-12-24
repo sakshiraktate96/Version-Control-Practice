@@ -1,5 +1,6 @@
 # Version Control & Repository Management
 
+
 ## Project Overview
 This project demonstrates practical knowledge of Linux basics, Git, and GitHub repository management.
 
@@ -18,13 +19,15 @@ This project demonstrates practical knowledge of Linux basics, Git, and GitHub r
 - Visual Studio Code
 
 ## Project Structure
-```text
+
 Version-Control-Practice/
+│
 ├── README.md
 ├── index.html
 ├── style.css
 └── screenshots/
-```
+    └── Project screenshots
+
 
 ## Author
 Sakshi Raktate
@@ -33,6 +36,7 @@ Sakshi Raktate
 Branches allow developers to work on new features without directly affecting the main branch.
 
 ## Git Commands Practiced
+
 - `git init` – Initialize repository
 - `git add` – Stage changes
 - `git commit` – Save changes
@@ -45,4 +49,4 @@ Branches allow developers to work on new features without directly affecting the
 This project demonstrates practical experience with Git and GitHub, including repository management, branching, and version control.
 
 ## Conflict Demo
-This project demonstrates Git collaboration using the main branch.
+This project demonstrates Git collaboration using both main and feature branches.
