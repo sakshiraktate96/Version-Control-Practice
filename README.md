@@ -35,7 +35,11 @@ without affecting the main branch.
 - git commit
 - git push
 - git branch
-- git checkout
+- git checkout## Project Status
+
+## Project status
+This project is developed using Git and GitHub.
+
 
 ## Project Status
 This project is managed using Git and GitHub.
