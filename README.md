@@ -45,4 +45,4 @@ Branches allow developers to work on new features without directly affecting the
 This project demonstrates practical experience with Git and GitHub, including repository management, branching, and version control.
 
 ## Conflict Demo
-This project demonstrates Git branching and version control.
+This project demonstrates Git collaboration using the main branch.
